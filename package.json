@@ -37,7 +37,7 @@
   "type": "module",
   "dependencies": {
     "@dotenvx/dotenvx": "^1.59.1",
-    "@fontsource/varela": "^5.2.8",
+    "@fontsource/varela": "^6.0.0",
     "@sveltestrap/sveltestrap": "^7.1.0",
     "aws4fetch": "^1.0.20",
     "bootstrap": "^5.3.8",
